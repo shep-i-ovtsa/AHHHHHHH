@@ -13,10 +13,10 @@
 // Emotion videos on the brain screen (needs SD card).  0 = no videos, no brain-screen drawing.
 #define USE_EMOTION_VIDEO    1
 // If a video file is missing / no SD card, draw a simple built-in face instead.
-#define USE_FALLBACK_FACES   1
+#define USE_FALLBACK_FACES   0
 
 // Autonomous: 0 = do nothing, 1 = drive straight forward AUTON_DRIVE_INCHES (simple "mobility" auton)
-#define AUTON_ROUTINE        1
+#define AUTON_ROUTINE        0
 #define AUTON_DRIVE_INCHES   20.0
 
 /* ------------------------------- PORTS -------------------------------------- */
@@ -35,10 +35,10 @@
 #define PNEUMATIC_EXTENDED_IS_LOW 0      // set 1 if the piston moves the wrong way (inverts the output)
 
 /* ------------------------------ DRIVETRAIN ---------------------------------- */
-#define DRIVE_GEARS           pros::v5::MotorGears::green   // red / green / blue cartridge in the drive motors
-#define WHEEL_DIAMETER_IN     3.25       // 2.75 / 3.25 / 4.0
+#define DRIVE_GEARS           pros::v5::MotorGears::blue   // red / green / blue cartridge in the drive motors
+#define WHEEL_DIAMETER_IN     2.75       // 2.75 / 3.25 / 4.0
 #define MOTOR_TO_WHEEL_RATIO  1.0        // wheel revs per motor rev (1.0 = direct, 0.75 = 36:48, etc.)
-#define JOY_DEADBAND          5
+#define JOY_DEADBAND          7
 
 /* ---------------------------- MECHANISM TUNING ------------------------------ */
 #define INTAKE_SPEED          127
